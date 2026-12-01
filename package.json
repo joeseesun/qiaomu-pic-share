@@ -1,0 +1,31 @@
+{
+  "name": "inkcard-poster-extension",
+  "version": "1.0.0",
+  "private": true,
+  "description": "墨卡 · 网页划词生成精美文字海报 Chrome 扩展",
+  "type": "module",
+  "scripts": {
+    "dev": "wxt",
+    "build": "wxt build",
+    "zip": "wxt zip",
+    "postinstall": "wxt prepare",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "lucide-react": "^0.511.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.5",
+    "@types/chrome": "^0.0.320",
+    "@types/react": "^19.1.2",
+    "@types/react-dom": "^19.1.2",
+    "@wxt-dev/module-react": "^1.1.2",
+    "tailwindcss": "^4.1.5",
+    "typescript": "^5.8.3",
+    "vitest": "^3.1.2",
+    "wxt": "^0.21.5"
+  }
+}
